@@ -1,0 +1,2469 @@
+{
+  "activities": [
+    {
+      "id": "fake-1794839375025-0",
+      "name": "Gala de la rentrée 2027",
+      "mode": "soumission",
+      "state": "facturee",
+      "billed_at": "2027-02-16",
+      "client_type": "interne",
+      "department": "DIRECTION DES SERVICES INFORMATIONNELLES",
+      "date_start": "2027-02-14",
+      "date_end": "2027-02-16",
+      "attendees_count": 192,
+      "description": "Données de test générées",
+      "responsable": "Marie Pelletier",
+      "responsable_first_name": "Marie",
+      "responsable_last_name": "Pelletier",
+      "activity_manager": {
+        "first_name": "Marie",
+        "last_name": "Pelletier",
+        "type": "employe",
+        "email": "marie.pelletier@example.com",
+        "phone": "418-555-9008"
+      },
+      "reservations": [
+        {
+          "id": "fake-res-0-0",
+          "room_name": "SALON",
+          "tariff_amount": 50,
+          "client_type": "interne",
+          "slots": [
+            {
+              "date": "2027-02-14",
+              "start_time": "13:00",
+              "end_time": "18:00"
+            },
+            {
+              "date": "2027-02-15",
+              "start_time": "13:00",
+              "end_time": "15:00"
+            },
+            {
+              "date": "2027-02-16",
+              "start_time": "13:00",
+              "end_time": "16:00"
+            }
+          ],
+          "staff": [],
+          "services": [],
+          "other_fees": []
+        }
+      ],
+      "distributions": [
+        {
+          "id": "fake-dist-0",
+          "account_code": "892-9020-05-889",
+          "amount": 1099
+        }
+      ]
+    },
+    {
+      "id": "fake-1794839375025-1",
+      "name": "Colloque printanier 2027",
+      "mode": "soumission",
+      "state": "approuvee",
+      "billed_at": "",
+      "client_type": "interne",
+      "department": "DIRECTION DES SERVICES INFORMATIONNELLES",
+      "date_start": "2027-03-03",
+      "date_end": "2027-03-03",
+      "attendees_count": 31,
+      "description": "Données de test générées",
+      "responsable": "Luc Bouchard",
+      "responsable_first_name": "Luc",
+      "responsable_last_name": "Bouchard",
+      "activity_manager": {
+        "first_name": "Luc",
+        "last_name": "Bouchard",
+        "type": "employe",
+        "email": "luc.bouchard@example.com",
+        "phone": "418-555-8980"
+      },
+      "reservations": [
+        {
+          "id": "fake-res-1-0",
+          "room_name": "SFB-POLY",
+          "tariff_amount": 375,
+          "client_type": "interne",
+          "slots": [
+            {
+              "date": "2027-03-03",
+              "start_time": "15:00",
+              "end_time": "20:00"
+            }
+          ],
+          "staff": [],
+          "services": [],
+          "other_fees": []
+        },
+        {
+          "id": "fake-res-1-1",
+          "room_name": "HALL SFB",
+          "tariff_amount": 0,
+          "client_type": "interne",
+          "slots": [
+            {
+              "date": "2027-03-03",
+              "start_time": "08:00",
+              "end_time": "13:00"
+            }
+          ],
+          "staff": [],
+          "services": [],
+          "other_fees": []
+        }
+      ],
+      "distributions": [
+        {
+          "id": "fake-dist-1",
+          "account_code": "892-9020-05-889",
+          "amount": 463
+        }
+      ]
+    },
+    {
+      "id": "fake-1794839375025-2",
+      "name": "Spectacle techno 2026",
+      "mode": "soumission",
+      "state": "facturee",
+      "billed_at": "2026-12-16",
+      "client_type": "externe",
+      "department": "CLIENT EXTERNE",
+      "date_start": "2026-12-16",
+      "date_end": "2026-12-16",
+      "attendees_count": 111,
+      "description": "Données de test générées",
+      "responsable": "Marc Gauthier",
+      "responsable_first_name": "Marc",
+      "responsable_last_name": "Gauthier",
+      "activity_manager": {
+        "first_name": "Marc",
+        "last_name": "Gauthier",
+        "type": "externe",
+        "email": "marc.gauthier@example.com",
+        "phone": "418-555-4200"
+      },
+      "reservations": [
+        {
+          "id": "fake-res-2-0",
+          "room_name": "SFB-SALON-HALL",
+          "tariff_amount": 0,
+          "client_type": "externe",
+          "slots": [
+            {
+              "date": "2026-12-16",
+              "start_time": "18:00",
+              "end_time": "23:00"
+            }
+          ],
+          "staff": [],
+          "services": [],
+          "other_fees": []
+        },
+        {
+          "id": "fake-res-2-1",
+          "room_name": "SFB-SALON-HALL",
+          "tariff_amount": 0,
+          "client_type": "externe",
+          "slots": [
+            {
+              "date": "2026-12-16",
+              "start_time": "09:00",
+              "end_time": "14:00"
+            }
+          ],
+          "staff": [],
+          "services": [],
+          "other_fees": []
+        }
+      ],
+      "distributions": [
+        {
+          "id": "fake-dist-2",
+          "account_code": "892-9020-07-870",
+          "amount": 1319
+        }
+      ]
+    },
+    {
+      "id": "fake-1794839375026-3",
+      "name": "Colloque des partenaires 2027",
+      "mode": "soumission",
+      "state": "terminee",
+      "billed_at": "2027-04-13",
+      "client_type": "interne",
+      "department": "DIRECTION GÉNÉRALE",
+      "date_start": "2027-04-13",
+      "date_end": "2027-04-13",
+      "attendees_count": 169,
+      "description": "Données de test générées",
+      "responsable": "Marc Bouchard",
+      "responsable_first_name": "Marc",
+      "responsable_last_name": "Bouchard",
+      "activity_manager": {
+        "first_name": "Marc",
+        "last_name": "Bouchard",
+        "type": "employe",
+        "email": "marc.bouchard@example.com",
+        "phone": "418-555-8351"
+      },
+      "reservations": [
+        {
+          "id": "fake-res-3-0",
+          "room_name": "POLY",
+          "tariff_amount": 175,
+          "client_type": "interne",
+          "slots": [
+            {
+              "date": "2027-04-13",
+              "start_time": "09:00",
+              "end_time": "14:00"
+            }
+          ],
+          "staff": [],
+          "services": [],
+          "other_fees": []
+        }
+      ],
+      "distributions": [
+        {
+          "id": "fake-dist-3",
+          "account_code": "892-9020-01-849",
+          "amount": 2082
+        }
+      ]
+    },
+    {
+      "id": "fake-1794839375026-4",
+      "name": "Réunion de la rentrée 2026",
+      "mode": "soumission",
+      "state": "brouillon",
+      "billed_at": "",
+      "client_type": "externe",
+      "department": "CLIENT EXTERNE",
+      "date_start": "2026-08-15",
+      "date_end": "2026-08-17",
+      "attendees_count": 232,
+      "description": "Données de test générées",
+      "responsable": "Marc Bouchard",
+      "responsable_first_name": "Marc",
+      "responsable_last_name": "Bouchard",
+      "activity_manager": {
+        "first_name": "Marc",
+        "last_name": "Bouchard",
+        "type": "externe",
+        "email": "marc.bouchard@example.com",
+        "phone": "418-555-7354"
+      },
+      "reservations": [
+        {
+          "id": "fake-res-4-0",
+          "room_name": "SFB-SALON-HALL",
+          "tariff_amount": 0,
+          "client_type": "externe",
+          "slots": [
+            {
+              "date": "2026-08-15",
+              "start_time": "14:00",
+              "end_time": "16:00"
+            },
+            {
+              "date": "2026-08-16",
+              "start_time": "14:00",
+              "end_time": "18:00"
+            },
+            {
+              "date": "2026-08-17",
+              "start_time": "14:00",
+              "end_time": "16:00"
+            }
+          ],
+          "staff": [],
+          "services": [],
+          "other_fees": []
+        },
+        {
+          "id": "fake-res-4-1",
+          "room_name": "POLY",
+          "tariff_amount": 0,
+          "client_type": "externe",
+          "slots": [
+            {
+              "date": "2026-08-15",
+              "start_time": "12:00",
+              "end_time": "15:00"
+            },
+            {
+              "date": "2026-08-16",
+              "start_time": "12:00",
+              "end_time": "14:00"
+            },
+            {
+              "date": "2026-08-17",
+              "start_time": "12:00",
+              "end_time": "15:00"
+            }
+          ],
+          "staff": [],
+          "services": [],
+          "other_fees": []
+        }
+      ],
+      "distributions": [
+        {
+          "id": "fake-dist-4",
+          "account_code": "892-9020-00-853",
+          "amount": 1242
+        }
+      ]
+    },
+    {
+      "id": "fake-1794839375026-5",
+      "name": "Formation des partenaires 2027",
+      "mode": "soumission",
+      "state": "facturee",
+      "billed_at": "2027-01-30",
+      "client_type": "interne",
+      "department": "DRH - DIRECTION DES RESSOURCES HUMAINES",
+      "date_start": "2027-01-30",
+      "date_end": "2027-01-30",
+      "attendees_count": 231,
+      "description": "Données de test générées",
+      "responsable": "Luc Gauthier",
+      "responsable_first_name": "Luc",
+      "responsable_last_name": "Gauthier",
+      "activity_manager": {
+        "first_name": "Luc",
+        "last_name": "Gauthier",
+        "type": "employe",
+        "email": "luc.gauthier@example.com",
+        "phone": "418-555-6772"
+      },
+      "reservations": [
+        {
+          "id": "fake-res-5-0",
+          "room_name": "HALL SFB",
+          "tariff_amount": 0,
+          "client_type": "interne",
+          "slots": [
+            {
+              "date": "2027-01-30",
+              "start_time": "16:00",
+              "end_time": "21:00"
+            }
+          ],
+          "staff": [],
+          "services": [],
+          "other_fees": []
+        },
+        {
+          "id": "fake-res-5-1",
+          "room_name": "SFB-POLY",
+          "tariff_amount": 375,
+          "client_type": "interne",
+          "slots": [
+            {
+              "date": "2027-01-30",
+              "start_time": "11:00",
+              "end_time": "15:00"
+            }
+          ],
+          "staff": [],
+          "services": [],
+          "other_fees": []
+        }
+      ],
+      "distributions": [
+        {
+          "id": "fake-dist-5",
+          "account_code": "892-9020-00-851",
+          "amount": 264
+        }
+      ]
+    },
+    {
+      "id": "fake-1794839375026-6",
+      "name": "Atelier santé 2027",
+      "mode": "soumission",
+      "state": "facturee",
+      "billed_at": "2027-01-07",
+      "client_type": "interne",
+      "department": "ANIMATION PÉDAGOGIQUE (ALEXANDRA  HÉBERT)",
+      "date_start": "2027-01-06",
+      "date_end": "2027-01-07",
+      "attendees_count": 350,
+      "description": "Données de test générées",
+      "responsable": "Éric Bouchard",
+      "responsable_first_name": "Éric",
+      "responsable_last_name": "Bouchard",
+      "activity_manager": {
+        "first_name": "Éric",
+        "last_name": "Bouchard",
+        "type": "employe",
+        "email": "eric.bouchard@example.com",
+        "phone": "418-555-3301"
+      },
+      "reservations": [
+        {
+          "id": "fake-res-6-0",
+          "room_name": "SFB-POLY",
+          "tariff_amount": 375,
+          "client_type": "interne",
+          "slots": [
+            {
+              "date": "2027-01-06",
+              "start_time": "09:00",
+              "end_time": "13:00"
+            },
+            {
+              "date": "2027-01-07",
+              "start_time": "09:00",
+              "end_time": "14:00"
+            }
+          ],
+          "staff": [],
+          "services": [],
+          "other_fees": []
+        },
+        {
+          "id": "fake-res-6-1",
+          "room_name": "POLY",
+          "tariff_amount": 175,
+          "client_type": "interne",
+          "slots": [
+            {
+              "date": "2027-01-06",
+              "start_time": "13:00",
+              "end_time": "17:00"
+            },
+            {
+              "date": "2027-01-07",
+              "start_time": "13:00",
+              "end_time": "16:00"
+            }
+          ],
+          "staff": [],
+          "services": [],
+          "other_fees": []
+        }
+      ],
+      "distributions": [
+        {
+          "id": "fake-dist-6",
+          "account_code": "892-9020-00-851",
+          "amount": 523
+        }
+      ]
+    },
+    {
+      "id": "fake-1794839375026-7",
+      "name": "Assemblée régional 2026",
+      "mode": "soumission",
+      "state": "facturee",
+      "billed_at": "2026-07-24",
+      "client_type": "interne",
+      "department": "COMMUNICATION",
+      "date_start": "2026-07-24",
+      "date_end": "2026-07-24",
+      "attendees_count": 272,
+      "description": "Données de test générées",
+      "responsable": "Julie Fortin",
+      "responsable_first_name": "Julie",
+      "responsable_last_name": "Fortin",
+      "activity_manager": {
+        "first_name": "Julie",
+        "last_name": "Fortin",
+        "type": "employe",
+        "email": "julie.fortin@example.com",
+        "phone": "418-555-2671"
+      },
+      "reservations": [
+        {
+          "id": "fake-res-7-0",
+          "room_name": "POLY",
+          "tariff_amount": 175,
+          "client_type": "interne",
+          "slots": [
+            {
+              "date": "2026-07-24",
+              "start_time": "13:00",
+              "end_time": "15:00"
+            }
+          ],
+          "staff": [],
+          "services": [],
+          "other_fees": []
+        },
+        {
+          "id": "fake-res-7-1",
+          "room_name": "SALON",
+          "tariff_amount": 50,
+          "client_type": "interne",
+          "slots": [
+            {
+              "date": "2026-07-24",
+              "start_time": "17:00",
+              "end_time": "20:00"
+            }
+          ],
+          "staff": [],
+          "services": [],
+          "other_fees": []
+        }
+      ],
+      "distributions": [
+        {
+          "id": "fake-dist-7",
+          "account_code": "892-9020-01-870",
+          "amount": 204
+        }
+      ]
+    },
+    {
+      "id": "fake-1794839375026-8",
+      "name": "Souper-bénéfice printanier 2027",
+      "mode": "soumission",
+      "state": "planifiee",
+      "billed_at": "",
+      "client_type": "interne",
+      "department": "DIRECTION DES ÉTUDES (ENSEIGNANTS)",
+      "date_start": "2027-01-02",
+      "date_end": "2027-01-03",
+      "attendees_count": 335,
+      "description": "Données de test générées",
+      "responsable": "Marc Gagnon",
+      "responsable_first_name": "Marc",
+      "responsable_last_name": "Gagnon",
+      "activity_manager": {
+        "first_name": "Marc",
+        "last_name": "Gagnon",
+        "type": "employe",
+        "email": "marc.gagnon@example.com",
+        "phone": "418-555-7263"
+      },
+      "reservations": [
+        {
+          "id": "fake-res-8-0",
+          "room_name": "SALON",
+          "tariff_amount": 50,
+          "client_type": "interne",
+          "slots": [
+            {
+              "date": "2027-01-02",
+              "start_time": "18:00",
+              "end_time": "21:00"
+            },
+            {
+              "date": "2027-01-03",
+              "start_time": "18:00",
+              "end_time": "21:00"
+            }
+          ],
+          "staff": [],
+          "services": [],
+          "other_fees": []
+        },
+        {
+          "id": "fake-res-8-1",
+          "room_name": "POLY",
+          "tariff_amount": 175,
+          "client_type": "interne",
+          "slots": [
+            {
+              "date": "2027-01-02",
+              "start_time": "13:00",
+              "end_time": "18:00"
+            },
+            {
+              "date": "2027-01-03",
+              "start_time": "13:00",
+              "end_time": "17:00"
+            }
+          ],
+          "staff": [],
+          "services": [],
+          "other_fees": []
+        }
+      ],
+      "distributions": [
+        {
+          "id": "fake-dist-8",
+          "account_code": "892-9020-00-864",
+          "amount": 1533
+        }
+      ]
+    },
+    {
+      "id": "fake-1794839375026-9",
+      "name": "Souper-bénéfice santé 2026",
+      "mode": "soumission",
+      "state": "soumise",
+      "billed_at": "",
+      "client_type": "interne",
+      "department": "DIRECTION DES ÉTUDES (ENSEIGNANTS)",
+      "date_start": "2026-12-07",
+      "date_end": "2026-12-09",
+      "attendees_count": 276,
+      "description": "Données de test générées",
+      "responsable": "Isabelle Fortin",
+      "responsable_first_name": "Isabelle",
+      "responsable_last_name": "Fortin",
+      "activity_manager": {
+        "first_name": "Isabelle",
+        "last_name": "Fortin",
+        "type": "employe",
+        "email": "isabelle.fortin@example.com",
+        "phone": "418-555-3499"
+      },
+      "reservations": [
+        {
+          "id": "fake-res-9-0",
+          "room_name": "POLY",
+          "tariff_amount": 175,
+          "client_type": "interne",
+          "slots": [
+            {
+              "date": "2026-12-07",
+              "start_time": "14:00",
+              "end_time": "17:00"
+            },
+            {
+              "date": "2026-12-08",
+              "start_time": "14:00",
+              "end_time": "16:00"
+            },
+            {
+              "date": "2026-12-09",
+              "start_time": "14:00",
+              "end_time": "16:00"
+            }
+          ],
+          "staff": [],
+          "services": [],
+          "other_fees": []
+        }
+      ],
+      "distributions": [
+        {
+          "id": "fake-dist-9",
+          "account_code": "892-9020-00-864",
+          "amount": 2564
+        }
+      ]
+    },
+    {
+      "id": "fake-1794839375026-10",
+      "name": "Réunion annuel 2027",
+      "mode": "soumission",
+      "state": "brouillon",
+      "billed_at": "",
+      "client_type": "interne",
+      "department": "VIE ÉTUDIANTE (SOPHIE HUPPÉ)",
+      "date_start": "2027-03-07",
+      "date_end": "2027-03-09",
+      "attendees_count": 365,
+      "description": "Données de test générées",
+      "responsable": "Julie Gagnon",
+      "responsable_first_name": "Julie",
+      "responsable_last_name": "Gagnon",
+      "activity_manager": {
+        "first_name": "Julie",
+        "last_name": "Gagnon",
+        "type": "employe",
+        "email": "julie.gagnon@example.com",
+        "phone": "418-555-4863"
+      },
+      "reservations": [
+        {
+          "id": "fake-res-10-0",
+          "room_name": "HALL SFB",
+          "tariff_amount": 0,
+          "client_type": "interne",
+          "slots": [
+            {
+              "date": "2027-03-07",
+              "start_time": "13:00",
+              "end_time": "15:00"
+            },
+            {
+              "date": "2027-03-08",
+              "start_time": "13:00",
+              "end_time": "18:00"
+            },
+            {
+              "date": "2027-03-09",
+              "start_time": "13:00",
+              "end_time": "16:00"
+            }
+          ],
+          "staff": [],
+          "services": [],
+          "other_fees": []
+        }
+      ],
+      "distributions": [
+        {
+          "id": "fake-dist-10",
+          "account_code": "892-9020-04-851",
+          "amount": 2756
+        }
+      ]
+    },
+    {
+      "id": "fake-1794839375026-11",
+      "name": "Souper-bénéfice régional 2026",
+      "mode": "soumission",
+      "state": "brouillon",
+      "billed_at": "",
+      "client_type": "interne",
+      "department": "BICQ",
+      "date_start": "2026-07-19",
+      "date_end": "2026-07-19",
+      "attendees_count": 169,
+      "description": "Données de test générées",
+      "responsable": "Isabelle Tremblay",
+      "responsable_first_name": "Isabelle",
+      "responsable_last_name": "Tremblay",
+      "activity_manager": {
+        "first_name": "Isabelle",
+        "last_name": "Tremblay",
+        "type": "employe",
+        "email": "isabelle.tremblay@example.com",
+        "phone": "418-555-2462"
+      },
+      "reservations": [
+        {
+          "id": "fake-res-11-0",
+          "room_name": "HALL SFB",
+          "tariff_amount": 0,
+          "client_type": "interne",
+          "slots": [
+            {
+              "date": "2026-07-19",
+              "start_time": "10:00",
+              "end_time": "15:00"
+            }
+          ],
+          "staff": [],
+          "services": [],
+          "other_fees": []
+        }
+      ],
+      "distributions": [
+        {
+          "id": "fake-dist-11",
+          "account_code": "892-9020-04-870",
+          "amount": 2382
+        }
+      ]
+    },
+    {
+      "id": "fake-1794839375026-12",
+      "name": "Conférence régional 2026",
+      "mode": "soumission",
+      "state": "facturee",
+      "billed_at": "2026-09-25",
+      "client_type": "interne",
+      "department": "ANIMATION PÉDAGOGIQUE (ALEXANDRA  HÉBERT)",
+      "date_start": "2026-09-25",
+      "date_end": "2026-09-25",
+      "attendees_count": 117,
+      "description": "Données de test générées",
+      "responsable": "Éric Morin",
+      "responsable_first_name": "Éric",
+      "responsable_last_name": "Morin",
+      "activity_manager": {
+        "first_name": "Éric",
+        "last_name": "Morin",
+        "type": "employe",
+        "email": "eric.morin@example.com",
+        "phone": "418-555-8216"
+      },
+      "reservations": [
+        {
+          "id": "fake-res-12-0",
+          "room_name": "SFB-SALON-HALL",
+          "tariff_amount": 200,
+          "client_type": "interne",
+          "slots": [
+            {
+              "date": "2026-09-25",
+              "start_time": "16:00",
+              "end_time": "19:00"
+            }
+          ],
+          "staff": [],
+          "services": [],
+          "other_fees": []
+        }
+      ],
+      "distributions": [
+        {
+          "id": "fake-dist-12",
+          "account_code": "892-9020-07-889",
+          "amount": 380
+        }
+      ]
+    },
+    {
+      "id": "fake-1794839375026-13",
+      "name": "Colloque printanier 2027",
+      "mode": "soumission",
+      "state": "planifiee",
+      "billed_at": "",
+      "client_type": "externe",
+      "department": "CLIENT EXTERNE",
+      "date_start": "2027-03-07",
+      "date_end": "2027-03-08",
+      "attendees_count": 378,
+      "description": "Données de test générées",
+      "responsable": "Sophie Tremblay",
+      "responsable_first_name": "Sophie",
+      "responsable_last_name": "Tremblay",
+      "activity_manager": {
+        "first_name": "Sophie",
+        "last_name": "Tremblay",
+        "type": "externe",
+        "email": "sophie.tremblay@example.com",
+        "phone": "418-555-4830"
+      },
+      "reservations": [
+        {
+          "id": "fake-res-13-0",
+          "room_name": "HALL SFB",
+          "tariff_amount": 0,
+          "client_type": "externe",
+          "slots": [
+            {
+              "date": "2027-03-07",
+              "start_time": "13:00",
+              "end_time": "18:00"
+            },
+            {
+              "date": "2027-03-08",
+              "start_time": "13:00",
+              "end_time": "15:00"
+            }
+          ],
+          "staff": [],
+          "services": [],
+          "other_fees": []
+        }
+      ],
+      "distributions": [
+        {
+          "id": "fake-dist-13",
+          "account_code": "892-9020-05-889",
+          "amount": 1130
+        }
+      ]
+    },
+    {
+      "id": "fake-1794839375026-14",
+      "name": "Conférence de la rentrée 2026",
+      "mode": "soumission",
+      "state": "planifiee",
+      "billed_at": "",
+      "client_type": "interne",
+      "department": "DRH - DIRECTION DES RESSOURCES HUMAINES",
+      "date_start": "2026-08-21",
+      "date_end": "2026-08-22",
+      "attendees_count": 313,
+      "description": "Données de test générées",
+      "responsable": "Julie Tremblay",
+      "responsable_first_name": "Julie",
+      "responsable_last_name": "Tremblay",
+      "activity_manager": {
+        "first_name": "Julie",
+        "last_name": "Tremblay",
+        "type": "employe",
+        "email": "julie.tremblay@example.com",
+        "phone": "418-555-1562"
+      },
+      "reservations": [
+        {
+          "id": "fake-res-14-0",
+          "room_name": "SFB-SALON-HALL",
+          "tariff_amount": 200,
+          "client_type": "interne",
+          "slots": [
+            {
+              "date": "2026-08-21",
+              "start_time": "16:00",
+              "end_time": "21:00"
+            },
+            {
+              "date": "2026-08-22",
+              "start_time": "16:00",
+              "end_time": "20:00"
+            }
+          ],
+          "staff": [],
+          "services": [],
+          "other_fees": []
+        }
+      ],
+      "distributions": [
+        {
+          "id": "fake-dist-14",
+          "account_code": "892-9020-04-849",
+          "amount": 1345
+        }
+      ]
+    },
+    {
+      "id": "fake-1794839375026-15",
+      "name": "Spectacle santé 2026",
+      "mode": "soumission",
+      "state": "facturee",
+      "billed_at": "2026-08-04",
+      "client_type": "interne",
+      "department": "FONDATION ASSELIN",
+      "date_start": "2026-08-02",
+      "date_end": "2026-08-04",
+      "attendees_count": 245,
+      "description": "Données de test générées",
+      "responsable": "Éric Tremblay",
+      "responsable_first_name": "Éric",
+      "responsable_last_name": "Tremblay",
+      "activity_manager": {
+        "first_name": "Éric",
+        "last_name": "Tremblay",
+        "type": "employe",
+        "email": "eric.tremblay@example.com",
+        "phone": "418-555-9617"
+      },
+      "reservations": [
+        {
+          "id": "fake-res-15-0",
+          "room_name": "SFB-SALON-HALL",
+          "tariff_amount": 200,
+          "client_type": "interne",
+          "slots": [
+            {
+              "date": "2026-08-02",
+              "start_time": "12:00",
+              "end_time": "16:00"
+            },
+            {
+              "date": "2026-08-03",
+              "start_time": "12:00",
+              "end_time": "14:00"
+            },
+            {
+              "date": "2026-08-04",
+              "start_time": "12:00",
+              "end_time": "17:00"
+            }
+          ],
+          "staff": [],
+          "services": [],
+          "other_fees": []
+        },
+        {
+          "id": "fake-res-15-1",
+          "room_name": "HALL SFB",
+          "tariff_amount": 0,
+          "client_type": "interne",
+          "slots": [
+            {
+              "date": "2026-08-02",
+              "start_time": "09:00",
+              "end_time": "14:00"
+            },
+            {
+              "date": "2026-08-03",
+              "start_time": "09:00",
+              "end_time": "12:00"
+            },
+            {
+              "date": "2026-08-04",
+              "start_time": "09:00",
+              "end_time": "14:00"
+            }
+          ],
+          "staff": [],
+          "services": [],
+          "other_fees": []
+        }
+      ],
+      "distributions": [
+        {
+          "id": "fake-dist-15",
+          "account_code": "892-9020-01-870",
+          "amount": 2917
+        }
+      ]
+    },
+    {
+      "id": "fake-1794839375026-16",
+      "name": "Colloque santé 2027",
+      "mode": "soumission",
+      "state": "approuvee",
+      "billed_at": "",
+      "client_type": "interne",
+      "department": "DIRECTION DES ÉTUDES (ENSEIGNANTS)",
+      "date_start": "2027-03-12",
+      "date_end": "2027-03-13",
+      "attendees_count": 293,
+      "description": "Données de test générées",
+      "responsable": "Marc Tremblay",
+      "responsable_first_name": "Marc",
+      "responsable_last_name": "Tremblay",
+      "activity_manager": {
+        "first_name": "Marc",
+        "last_name": "Tremblay",
+        "type": "employe",
+        "email": "marc.tremblay@example.com",
+        "phone": "418-555-6512"
+      },
+      "reservations": [
+        {
+          "id": "fake-res-16-0",
+          "room_name": "SFB-POLY",
+          "tariff_amount": 375,
+          "client_type": "interne",
+          "slots": [
+            {
+              "date": "2027-03-12",
+              "start_time": "08:00",
+              "end_time": "11:00"
+            },
+            {
+              "date": "2027-03-13",
+              "start_time": "08:00",
+              "end_time": "11:00"
+            }
+          ],
+          "staff": [],
+          "services": [],
+          "other_fees": []
+        },
+        {
+          "id": "fake-res-16-1",
+          "room_name": "POLY",
+          "tariff_amount": 175,
+          "client_type": "interne",
+          "slots": [
+            {
+              "date": "2027-03-12",
+              "start_time": "08:00",
+              "end_time": "13:00"
+            },
+            {
+              "date": "2027-03-13",
+              "start_time": "08:00",
+              "end_time": "13:00"
+            }
+          ],
+          "staff": [],
+          "services": [],
+          "other_fees": []
+        }
+      ],
+      "distributions": [
+        {
+          "id": "fake-dist-16",
+          "account_code": "892-9020-01-889",
+          "amount": 2421
+        }
+      ]
+    },
+    {
+      "id": "fake-1794839375026-17",
+      "name": "Colloque des finissants 2026",
+      "mode": "soumission",
+      "state": "facturee",
+      "billed_at": "2026-11-03",
+      "client_type": "interne",
+      "department": "BRI - BUREAU DE LA RECHERCHE ET DE L'INNOVATION",
+      "date_start": "2026-11-02",
+      "date_end": "2026-11-03",
+      "attendees_count": 364,
+      "description": "Données de test générées",
+      "responsable": "Éric Roy",
+      "responsable_first_name": "Éric",
+      "responsable_last_name": "Roy",
+      "activity_manager": {
+        "first_name": "Éric",
+        "last_name": "Roy",
+        "type": "employe",
+        "email": "eric.roy@example.com",
+        "phone": "418-555-8866"
+      },
+      "reservations": [
+        {
+          "id": "fake-res-17-0",
+          "room_name": "SFB-SALON-HALL",
+          "tariff_amount": 200,
+          "client_type": "interne",
+          "slots": [
+            {
+              "date": "2026-11-02",
+              "start_time": "14:00",
+              "end_time": "17:00"
+            },
+            {
+              "date": "2026-11-03",
+              "start_time": "14:00",
+              "end_time": "19:00"
+            }
+          ],
+          "staff": [],
+          "services": [],
+          "other_fees": []
+        }
+      ],
+      "distributions": [
+        {
+          "id": "fake-dist-17",
+          "account_code": "892-9020-01-889",
+          "amount": 2628
+        }
+      ]
+    },
+    {
+      "id": "fake-1794839375026-18",
+      "name": "Réunion techno 2026",
+      "mode": "soumission",
+      "state": "facturee",
+      "billed_at": "2026-09-08",
+      "client_type": "interne",
+      "department": "VIE ÉTUDIANTE (SOPHIE HUPPÉ)",
+      "date_start": "2026-09-07",
+      "date_end": "2026-09-08",
+      "attendees_count": 71,
+      "description": "Données de test générées",
+      "responsable": "Julie Fortin",
+      "responsable_first_name": "Julie",
+      "responsable_last_name": "Fortin",
+      "activity_manager": {
+        "first_name": "Julie",
+        "last_name": "Fortin",
+        "type": "employe",
+        "email": "julie.fortin@example.com",
+        "phone": "418-555-4888"
+      },
+      "reservations": [
+        {
+          "id": "fake-res-18-0",
+          "room_name": "SALON",
+          "tariff_amount": 50,
+          "client_type": "interne",
+          "slots": [
+            {
+              "date": "2026-09-07",
+              "start_time": "17:00",
+              "end_time": "21:00"
+            },
+            {
+              "date": "2026-09-08",
+              "start_time": "17:00",
+              "end_time": "21:00"
+            }
+          ],
+          "staff": [],
+          "services": [],
+          "other_fees": []
+        }
+      ],
+      "distributions": [
+        {
+          "id": "fake-dist-18",
+          "account_code": "892-9020-00-870",
+          "amount": 1726
+        }
+      ]
+    },
+    {
+      "id": "fake-1794839375026-19",
+      "name": "Réunion des partenaires 2027",
+      "mode": "soumission",
+      "state": "planifiee",
+      "billed_at": "",
+      "client_type": "externe",
+      "department": "CLIENT EXTERNE",
+      "date_start": "2027-02-28",
+      "date_end": "2027-02-28",
+      "attendees_count": 174,
+      "description": "Données de test générées",
+      "responsable": "Luc Morin",
+      "responsable_first_name": "Luc",
+      "responsable_last_name": "Morin",
+      "activity_manager": {
+        "first_name": "Luc",
+        "last_name": "Morin",
+        "type": "externe",
+        "email": "luc.morin@example.com",
+        "phone": "418-555-4365"
+      },
+      "reservations": [
+        {
+          "id": "fake-res-19-0",
+          "room_name": "POLY",
+          "tariff_amount": 0,
+          "client_type": "externe",
+          "slots": [
+            {
+              "date": "2027-02-28",
+              "start_time": "10:00",
+              "end_time": "14:00"
+            }
+          ],
+          "staff": [],
+          "services": [],
+          "other_fees": []
+        }
+      ],
+      "distributions": [
+        {
+          "id": "fake-dist-19",
+          "account_code": "892-9020-06-870",
+          "amount": 1340
+        }
+      ]
+    },
+    {
+      "id": "fake-1794839375026-20",
+      "name": "Gala printanier 2026",
+      "mode": "soumission",
+      "state": "approuvee",
+      "billed_at": "",
+      "client_type": "externe",
+      "department": "CLIENT EXTERNE",
+      "date_start": "2026-09-05",
+      "date_end": "2026-09-06",
+      "attendees_count": 173,
+      "description": "Données de test générées",
+      "responsable": "Sophie Bouchard",
+      "responsable_first_name": "Sophie",
+      "responsable_last_name": "Bouchard",
+      "activity_manager": {
+        "first_name": "Sophie",
+        "last_name": "Bouchard",
+        "type": "externe",
+        "email": "sophie.bouchard@example.com",
+        "phone": "418-555-1597"
+      },
+      "reservations": [
+        {
+          "id": "fake-res-20-0",
+          "room_name": "SFB-POLY",
+          "tariff_amount": 0,
+          "client_type": "externe",
+          "slots": [
+            {
+              "date": "2026-09-05",
+              "start_time": "13:00",
+              "end_time": "15:00"
+            },
+            {
+              "date": "2026-09-06",
+              "start_time": "13:00",
+              "end_time": "15:00"
+            }
+          ],
+          "staff": [],
+          "services": [],
+          "other_fees": []
+        }
+      ],
+      "distributions": [
+        {
+          "id": "fake-dist-20",
+          "account_code": "892-9020-05-889",
+          "amount": 454
+        }
+      ]
+    },
+    {
+      "id": "fake-1794839375026-21",
+      "name": "Spectacle de la rentrée 2027",
+      "mode": "soumission",
+      "state": "facturee",
+      "billed_at": "2027-04-24",
+      "client_type": "interne",
+      "department": "DIRECTION DES SERVICES INFORMATIONNELLES",
+      "date_start": "2027-04-24",
+      "date_end": "2027-04-24",
+      "attendees_count": 194,
+      "description": "Données de test générées",
+      "responsable": "Marc Tremblay",
+      "responsable_first_name": "Marc",
+      "responsable_last_name": "Tremblay",
+      "activity_manager": {
+        "first_name": "Marc",
+        "last_name": "Tremblay",
+        "type": "employe",
+        "email": "marc.tremblay@example.com",
+        "phone": "418-555-9611"
+      },
+      "reservations": [
+        {
+          "id": "fake-res-21-0",
+          "room_name": "SALON",
+          "tariff_amount": 50,
+          "client_type": "interne",
+          "slots": [
+            {
+              "date": "2027-04-24",
+              "start_time": "17:00",
+              "end_time": "19:00"
+            }
+          ],
+          "staff": [],
+          "services": [],
+          "other_fees": []
+        },
+        {
+          "id": "fake-res-21-1",
+          "room_name": "POLY",
+          "tariff_amount": 175,
+          "client_type": "interne",
+          "slots": [
+            {
+              "date": "2027-04-24",
+              "start_time": "09:00",
+              "end_time": "14:00"
+            }
+          ],
+          "staff": [],
+          "services": [],
+          "other_fees": []
+        }
+      ],
+      "distributions": [
+        {
+          "id": "fake-dist-21",
+          "account_code": "892-9020-00-864",
+          "amount": 676
+        }
+      ]
+    },
+    {
+      "id": "fake-1794839375026-22",
+      "name": "Lancement techno 2026",
+      "mode": "soumission",
+      "state": "soumise",
+      "billed_at": "",
+      "client_type": "externe",
+      "department": "CLIENT EXTERNE",
+      "date_start": "2026-09-18",
+      "date_end": "2026-09-20",
+      "attendees_count": 180,
+      "description": "Données de test générées",
+      "responsable": "Jean Roy",
+      "responsable_first_name": "Jean",
+      "responsable_last_name": "Roy",
+      "activity_manager": {
+        "first_name": "Jean",
+        "last_name": "Roy",
+        "type": "externe",
+        "email": "jean.roy@example.com",
+        "phone": "418-555-4619"
+      },
+      "reservations": [
+        {
+          "id": "fake-res-22-0",
+          "room_name": "SFB-SALON-HALL",
+          "tariff_amount": 0,
+          "client_type": "externe",
+          "slots": [
+            {
+              "date": "2026-09-18",
+              "start_time": "14:00",
+              "end_time": "19:00"
+            },
+            {
+              "date": "2026-09-19",
+              "start_time": "14:00",
+              "end_time": "17:00"
+            },
+            {
+              "date": "2026-09-20",
+              "start_time": "14:00",
+              "end_time": "16:00"
+            }
+          ],
+          "staff": [],
+          "services": [],
+          "other_fees": []
+        },
+        {
+          "id": "fake-res-22-1",
+          "room_name": "SFB-POLY",
+          "tariff_amount": 0,
+          "client_type": "externe",
+          "slots": [
+            {
+              "date": "2026-09-18",
+              "start_time": "18:00",
+              "end_time": "20:00"
+            },
+            {
+              "date": "2026-09-19",
+              "start_time": "18:00",
+              "end_time": "21:00"
+            },
+            {
+              "date": "2026-09-20",
+              "start_time": "18:00",
+              "end_time": "22:00"
+            }
+          ],
+          "staff": [],
+          "services": [],
+          "other_fees": []
+        }
+      ],
+      "distributions": [
+        {
+          "id": "fake-dist-22",
+          "account_code": "892-9020-00-849",
+          "amount": 951
+        }
+      ]
+    },
+    {
+      "id": "fake-1794839375026-23",
+      "name": "Formation printanier 2027",
+      "mode": "soumission",
+      "state": "approuvee",
+      "billed_at": "",
+      "client_type": "interne",
+      "department": "CLIENT EXTERNE",
+      "date_start": "2027-03-19",
+      "date_end": "2027-03-19",
+      "attendees_count": 158,
+      "description": "Données de test générées",
+      "responsable": "Sophie Bouchard",
+      "responsable_first_name": "Sophie",
+      "responsable_last_name": "Bouchard",
+      "activity_manager": {
+        "first_name": "Sophie",
+        "last_name": "Bouchard",
+        "type": "employe",
+        "email": "sophie.bouchard@example.com",
+        "phone": "418-555-6735"
+      },
+      "reservations": [
+        {
+          "id": "fake-res-23-0",
+          "room_name": "HALL SFB",
+          "tariff_amount": 0,
+          "client_type": "interne",
+          "slots": [
+            {
+              "date": "2027-03-19",
+              "start_time": "12:00",
+              "end_time": "14:00"
+            }
+          ],
+          "staff": [],
+          "services": [],
+          "other_fees": []
+        },
+        {
+          "id": "fake-res-23-1",
+          "room_name": "SFB-SALON-HALL",
+          "tariff_amount": 200,
+          "client_type": "interne",
+          "slots": [
+            {
+              "date": "2027-03-19",
+              "start_time": "08:00",
+              "end_time": "13:00"
+            }
+          ],
+          "staff": [],
+          "services": [],
+          "other_fees": []
+        }
+      ],
+      "distributions": [
+        {
+          "id": "fake-dist-23",
+          "account_code": "892-9020-00-864",
+          "amount": 535
+        }
+      ]
+    },
+    {
+      "id": "fake-1794839375026-24",
+      "name": "Colloque des partenaires 2026",
+      "mode": "soumission",
+      "state": "terminee",
+      "billed_at": "2026-08-08",
+      "client_type": "interne",
+      "department": "FONDATION ASSELIN",
+      "date_start": "2026-08-07",
+      "date_end": "2026-08-08",
+      "attendees_count": 287,
+      "description": "Données de test générées",
+      "responsable": "Marie Morin",
+      "responsable_first_name": "Marie",
+      "responsable_last_name": "Morin",
+      "activity_manager": {
+        "first_name": "Marie",
+        "last_name": "Morin",
+        "type": "employe",
+        "email": "marie.morin@example.com",
+        "phone": "418-555-5612"
+      },
+      "reservations": [
+        {
+          "id": "fake-res-24-0",
+          "room_name": "SFB-SALON-HALL",
+          "tariff_amount": 200,
+          "client_type": "interne",
+          "slots": [
+            {
+              "date": "2026-08-07",
+              "start_time": "14:00",
+              "end_time": "19:00"
+            },
+            {
+              "date": "2026-08-08",
+              "start_time": "14:00",
+              "end_time": "16:00"
+            }
+          ],
+          "staff": [],
+          "services": [],
+          "other_fees": []
+        },
+        {
+          "id": "fake-res-24-1",
+          "room_name": "SFB-POLY",
+          "tariff_amount": 375,
+          "client_type": "interne",
+          "slots": [
+            {
+              "date": "2026-08-07",
+              "start_time": "08:00",
+              "end_time": "13:00"
+            },
+            {
+              "date": "2026-08-08",
+              "start_time": "08:00",
+              "end_time": "12:00"
+            }
+          ],
+          "staff": [],
+          "services": [],
+          "other_fees": []
+        }
+      ],
+      "distributions": [
+        {
+          "id": "fake-dist-24",
+          "account_code": "892-9020-07-870",
+          "amount": 2107
+        }
+      ]
+    },
+    {
+      "id": "fake-1794839375026-25",
+      "name": "Lancement santé 2026",
+      "mode": "soumission",
+      "state": "approuvee",
+      "billed_at": "",
+      "client_type": "interne",
+      "department": "FONDATION ASSELIN",
+      "date_start": "2026-09-03",
+      "date_end": "2026-09-03",
+      "attendees_count": 127,
+      "description": "Données de test générées",
+      "responsable": "Luc Lavoie",
+      "responsable_first_name": "Luc",
+      "responsable_last_name": "Lavoie",
+      "activity_manager": {
+        "first_name": "Luc",
+        "last_name": "Lavoie",
+        "type": "employe",
+        "email": "luc.lavoie@example.com",
+        "phone": "418-555-0593"
+      },
+      "reservations": [
+        {
+          "id": "fake-res-25-0",
+          "room_name": "POLY",
+          "tariff_amount": 175,
+          "client_type": "interne",
+          "slots": [
+            {
+              "date": "2026-09-03",
+              "start_time": "15:00",
+              "end_time": "18:00"
+            }
+          ],
+          "staff": [],
+          "services": [],
+          "other_fees": []
+        }
+      ],
+      "distributions": [
+        {
+          "id": "fake-dist-25",
+          "account_code": "892-9020-04-870",
+          "amount": 1095
+        }
+      ]
+    },
+    {
+      "id": "fake-1794839375026-26",
+      "name": "Gala santé 2027",
+      "mode": "soumission",
+      "state": "facturee",
+      "billed_at": "2027-03-04",
+      "client_type": "interne",
+      "department": "CLIENT EXTERNE",
+      "date_start": "2027-03-04",
+      "date_end": "2027-03-04",
+      "attendees_count": 167,
+      "description": "Données de test générées",
+      "responsable": "Sophie Pelletier",
+      "responsable_first_name": "Sophie",
+      "responsable_last_name": "Pelletier",
+      "activity_manager": {
+        "first_name": "Sophie",
+        "last_name": "Pelletier",
+        "type": "employe",
+        "email": "sophie.pelletier@example.com",
+        "phone": "418-555-7692"
+      },
+      "reservations": [
+        {
+          "id": "fake-res-26-0",
+          "room_name": "SFB-SALON-HALL",
+          "tariff_amount": 200,
+          "client_type": "interne",
+          "slots": [
+            {
+              "date": "2027-03-04",
+              "start_time": "09:00",
+              "end_time": "13:00"
+            }
+          ],
+          "staff": [],
+          "services": [],
+          "other_fees": []
+        }
+      ],
+      "distributions": [
+        {
+          "id": "fake-dist-26",
+          "account_code": "892-9020-04-851",
+          "amount": 465
+        }
+      ]
+    },
+    {
+      "id": "fake-1794839375026-27",
+      "name": "Réunion de la rentrée 2026",
+      "mode": "soumission",
+      "state": "planifiee",
+      "billed_at": "",
+      "client_type": "interne",
+      "department": "COMMUNICATION",
+      "date_start": "2026-10-12",
+      "date_end": "2026-10-12",
+      "attendees_count": 124,
+      "description": "Données de test générées",
+      "responsable": "Julie Bouchard",
+      "responsable_first_name": "Julie",
+      "responsable_last_name": "Bouchard",
+      "activity_manager": {
+        "first_name": "Julie",
+        "last_name": "Bouchard",
+        "type": "employe",
+        "email": "julie.bouchard@example.com",
+        "phone": "418-555-1906"
+      },
+      "reservations": [
+        {
+          "id": "fake-res-27-0",
+          "room_name": "POLY",
+          "tariff_amount": 175,
+          "client_type": "interne",
+          "slots": [
+            {
+              "date": "2026-10-12",
+              "start_time": "16:00",
+              "end_time": "18:00"
+            }
+          ],
+          "staff": [],
+          "services": [],
+          "other_fees": []
+        }
+      ],
+      "distributions": [
+        {
+          "id": "fake-dist-27",
+          "account_code": "892-9020-07-889",
+          "amount": 1577
+        }
+      ]
+    },
+    {
+      "id": "fake-1794839375026-28",
+      "name": "Colloque printanier 2027",
+      "mode": "soumission",
+      "state": "facturee",
+      "billed_at": "2027-01-16",
+      "client_type": "interne",
+      "department": "DSATC",
+      "date_start": "2027-01-15",
+      "date_end": "2027-01-16",
+      "attendees_count": 153,
+      "description": "Données de test générées",
+      "responsable": "Luc Roy",
+      "responsable_first_name": "Luc",
+      "responsable_last_name": "Roy",
+      "activity_manager": {
+        "first_name": "Luc",
+        "last_name": "Roy",
+        "type": "employe",
+        "email": "luc.roy@example.com",
+        "phone": "418-555-8501"
+      },
+      "reservations": [
+        {
+          "id": "fake-res-28-0",
+          "room_name": "SFB-SALON-HALL",
+          "tariff_amount": 200,
+          "client_type": "interne",
+          "slots": [
+            {
+              "date": "2027-01-15",
+              "start_time": "13:00",
+              "end_time": "15:00"
+            },
+            {
+              "date": "2027-01-16",
+              "start_time": "13:00",
+              "end_time": "17:00"
+            }
+          ],
+          "staff": [],
+          "services": [],
+          "other_fees": []
+        },
+        {
+          "id": "fake-res-28-1",
+          "room_name": "SFB-POLY",
+          "tariff_amount": 375,
+          "client_type": "interne",
+          "slots": [
+            {
+              "date": "2027-01-15",
+              "start_time": "16:00",
+              "end_time": "18:00"
+            },
+            {
+              "date": "2027-01-16",
+              "start_time": "16:00",
+              "end_time": "19:00"
+            }
+          ],
+          "staff": [],
+          "services": [],
+          "other_fees": []
+        }
+      ],
+      "distributions": [
+        {
+          "id": "fake-dist-28",
+          "account_code": "892-9020-00-853",
+          "amount": 1515
+        }
+      ]
+    },
+    {
+      "id": "fake-1794839375026-29",
+      "name": "Atelier régional 2027",
+      "mode": "soumission",
+      "state": "facturee",
+      "billed_at": "2027-05-13",
+      "client_type": "interne",
+      "department": "DIRECTION DES SERVICES INFORMATIONNELLES",
+      "date_start": "2027-05-12",
+      "date_end": "2027-05-13",
+      "attendees_count": 398,
+      "description": "Données de test générées",
+      "responsable": "Marc Bouchard",
+      "responsable_first_name": "Marc",
+      "responsable_last_name": "Bouchard",
+      "activity_manager": {
+        "first_name": "Marc",
+        "last_name": "Bouchard",
+        "type": "employe",
+        "email": "marc.bouchard@example.com",
+        "phone": "418-555-7188"
+      },
+      "reservations": [
+        {
+          "id": "fake-res-29-0",
+          "room_name": "SFB-SALON-HALL",
+          "tariff_amount": 200,
+          "client_type": "interne",
+          "slots": [
+            {
+              "date": "2027-05-12",
+              "start_time": "11:00",
+              "end_time": "16:00"
+            },
+            {
+              "date": "2027-05-13",
+              "start_time": "11:00",
+              "end_time": "16:00"
+            }
+          ],
+          "staff": [],
+          "services": [],
+          "other_fees": []
+        }
+      ],
+      "distributions": [
+        {
+          "id": "fake-dist-29",
+          "account_code": "892-9020-06-870",
+          "amount": 1646
+        }
+      ]
+    },
+    {
+      "id": "fake-1794839375026-30",
+      "name": "Gala techno 2027",
+      "mode": "soumission",
+      "state": "facturee",
+      "billed_at": "2027-02-18",
+      "client_type": "externe",
+      "department": "CLIENT EXTERNE",
+      "date_start": "2027-02-18",
+      "date_end": "2027-02-18",
+      "attendees_count": 203,
+      "description": "Données de test générées",
+      "responsable": "Marie Côté",
+      "responsable_first_name": "Marie",
+      "responsable_last_name": "Côté",
+      "activity_manager": {
+        "first_name": "Marie",
+        "last_name": "Côté",
+        "type": "externe",
+        "email": "marie.cote@example.com",
+        "phone": "418-555-9790"
+      },
+      "reservations": [
+        {
+          "id": "fake-res-30-0",
+          "room_name": "SALON",
+          "tariff_amount": 100,
+          "client_type": "externe",
+          "slots": [
+            {
+              "date": "2027-02-18",
+              "start_time": "09:00",
+              "end_time": "12:00"
+            }
+          ],
+          "staff": [],
+          "services": [],
+          "other_fees": []
+        },
+        {
+          "id": "fake-res-30-1",
+          "room_name": "SFB-POLY",
+          "tariff_amount": 0,
+          "client_type": "externe",
+          "slots": [
+            {
+              "date": "2027-02-18",
+              "start_time": "13:00",
+              "end_time": "15:00"
+            }
+          ],
+          "staff": [],
+          "services": [],
+          "other_fees": []
+        }
+      ],
+      "distributions": [
+        {
+          "id": "fake-dist-30",
+          "account_code": "892-9020-01-849",
+          "amount": 806
+        }
+      ]
+    },
+    {
+      "id": "fake-1794839375026-31",
+      "name": "Réunion printanier 2026",
+      "mode": "soumission",
+      "state": "brouillon",
+      "billed_at": "",
+      "client_type": "interne",
+      "department": "DIRECTION DES SERVICES INFORMATIONNELLES",
+      "date_start": "2026-12-19",
+      "date_end": "2026-12-19",
+      "attendees_count": 11,
+      "description": "Données de test générées",
+      "responsable": "Marc Gagnon",
+      "responsable_first_name": "Marc",
+      "responsable_last_name": "Gagnon",
+      "activity_manager": {
+        "first_name": "Marc",
+        "last_name": "Gagnon",
+        "type": "employe",
+        "email": "marc.gagnon@example.com",
+        "phone": "418-555-4374"
+      },
+      "reservations": [
+        {
+          "id": "fake-res-31-0",
+          "room_name": "POLY",
+          "tariff_amount": 175,
+          "client_type": "interne",
+          "slots": [
+            {
+              "date": "2026-12-19",
+              "start_time": "13:00",
+              "end_time": "16:00"
+            }
+          ],
+          "staff": [],
+          "services": [],
+          "other_fees": []
+        }
+      ],
+      "distributions": [
+        {
+          "id": "fake-dist-31",
+          "account_code": "892-9020-00-889",
+          "amount": 2009
+        }
+      ]
+    },
+    {
+      "id": "fake-1794839375026-32",
+      "name": "Gala des partenaires 2027",
+      "mode": "soumission",
+      "state": "terminee",
+      "billed_at": "2027-03-18",
+      "client_type": "externe",
+      "department": "CLIENT EXTERNE",
+      "date_start": "2027-03-16",
+      "date_end": "2027-03-18",
+      "attendees_count": 295,
+      "description": "Données de test générées",
+      "responsable": "Marie Roy",
+      "responsable_first_name": "Marie",
+      "responsable_last_name": "Roy",
+      "activity_manager": {
+        "first_name": "Marie",
+        "last_name": "Roy",
+        "type": "externe",
+        "email": "marie.roy@example.com",
+        "phone": "418-555-0926"
+      },
+      "reservations": [
+        {
+          "id": "fake-res-32-0",
+          "room_name": "SFB-POLY",
+          "tariff_amount": 0,
+          "client_type": "externe",
+          "slots": [
+            {
+              "date": "2027-03-16",
+              "start_time": "09:00",
+              "end_time": "12:00"
+            },
+            {
+              "date": "2027-03-17",
+              "start_time": "09:00",
+              "end_time": "13:00"
+            },
+            {
+              "date": "2027-03-18",
+              "start_time": "09:00",
+              "end_time": "13:00"
+            }
+          ],
+          "staff": [],
+          "services": [],
+          "other_fees": []
+        },
+        {
+          "id": "fake-res-32-1",
+          "room_name": "SFB-POLY",
+          "tariff_amount": 0,
+          "client_type": "externe",
+          "slots": [
+            {
+              "date": "2027-03-16",
+              "start_time": "08:00",
+              "end_time": "11:00"
+            },
+            {
+              "date": "2027-03-17",
+              "start_time": "08:00",
+              "end_time": "10:00"
+            },
+            {
+              "date": "2027-03-18",
+              "start_time": "08:00",
+              "end_time": "12:00"
+            }
+          ],
+          "staff": [],
+          "services": [],
+          "other_fees": []
+        }
+      ],
+      "distributions": [
+        {
+          "id": "fake-dist-32",
+          "account_code": "892-9020-01-849",
+          "amount": 929
+        }
+      ]
+    },
+    {
+      "id": "fake-1794839375026-33",
+      "name": "Conférence des finissants 2026",
+      "mode": "soumission",
+      "state": "approuvee",
+      "billed_at": "",
+      "client_type": "interne",
+      "department": "CLIENT EXTERNE",
+      "date_start": "2026-11-20",
+      "date_end": "2026-11-20",
+      "attendees_count": 354,
+      "description": "Données de test générées",
+      "responsable": "Isabelle Bouchard",
+      "responsable_first_name": "Isabelle",
+      "responsable_last_name": "Bouchard",
+      "activity_manager": {
+        "first_name": "Isabelle",
+        "last_name": "Bouchard",
+        "type": "employe",
+        "email": "isabelle.bouchard@example.com",
+        "phone": "418-555-2951"
+      },
+      "reservations": [
+        {
+          "id": "fake-res-33-0",
+          "room_name": "POLY",
+          "tariff_amount": 175,
+          "client_type": "interne",
+          "slots": [
+            {
+              "date": "2026-11-20",
+              "start_time": "18:00",
+              "end_time": "21:00"
+            }
+          ],
+          "staff": [],
+          "services": [],
+          "other_fees": []
+        }
+      ],
+      "distributions": [
+        {
+          "id": "fake-dist-33",
+          "account_code": "892-9020-01-870",
+          "amount": 1542
+        }
+      ]
+    },
+    {
+      "id": "fake-1794839375026-34",
+      "name": "Atelier de la rentrée 2026",
+      "mode": "soumission",
+      "state": "brouillon",
+      "billed_at": "",
+      "client_type": "externe",
+      "department": "CLIENT EXTERNE",
+      "date_start": "2026-11-02",
+      "date_end": "2026-11-02",
+      "attendees_count": 79,
+      "description": "Données de test générées",
+      "responsable": "Luc Côté",
+      "responsable_first_name": "Luc",
+      "responsable_last_name": "Côté",
+      "activity_manager": {
+        "first_name": "Luc",
+        "last_name": "Côté",
+        "type": "externe",
+        "email": "luc.cote@example.com",
+        "phone": "418-555-5543"
+      },
+      "reservations": [
+        {
+          "id": "fake-res-34-0",
+          "room_name": "SFB-SALON-HALL",
+          "tariff_amount": 0,
+          "client_type": "externe",
+          "slots": [
+            {
+              "date": "2026-11-02",
+              "start_time": "13:00",
+              "end_time": "16:00"
+            }
+          ],
+          "staff": [],
+          "services": [],
+          "other_fees": []
+        },
+        {
+          "id": "fake-res-34-1",
+          "room_name": "SFB-SALON-HALL",
+          "tariff_amount": 0,
+          "client_type": "externe",
+          "slots": [
+            {
+              "date": "2026-11-02",
+              "start_time": "18:00",
+              "end_time": "21:00"
+            }
+          ],
+          "staff": [],
+          "services": [],
+          "other_fees": []
+        }
+      ],
+      "distributions": [
+        {
+          "id": "fake-dist-34",
+          "account_code": "892-9020-06-889",
+          "amount": 2835
+        }
+      ]
+    },
+    {
+      "id": "fake-1794839375026-35",
+      "name": "Gala techno 2027",
+      "mode": "soumission",
+      "state": "planifiee",
+      "billed_at": "",
+      "client_type": "interne",
+      "department": "BRI - BUREAU DE LA RECHERCHE ET DE L'INNOVATION",
+      "date_start": "2027-01-21",
+      "date_end": "2027-01-21",
+      "attendees_count": 262,
+      "description": "Données de test générées",
+      "responsable": "Marc Fortin",
+      "responsable_first_name": "Marc",
+      "responsable_last_name": "Fortin",
+      "activity_manager": {
+        "first_name": "Marc",
+        "last_name": "Fortin",
+        "type": "employe",
+        "email": "marc.fortin@example.com",
+        "phone": "418-555-9890"
+      },
+      "reservations": [
+        {
+          "id": "fake-res-35-0",
+          "room_name": "SFB-SALON-HALL",
+          "tariff_amount": 200,
+          "client_type": "interne",
+          "slots": [
+            {
+              "date": "2027-01-21",
+              "start_time": "08:00",
+              "end_time": "11:00"
+            }
+          ],
+          "staff": [],
+          "services": [],
+          "other_fees": []
+        }
+      ],
+      "distributions": [
+        {
+          "id": "fake-dist-35",
+          "account_code": "892-9020-00-869",
+          "amount": 2933
+        }
+      ]
+    },
+    {
+      "id": "fake-1794839375026-36",
+      "name": "Assemblée des partenaires 2027",
+      "mode": "soumission",
+      "state": "brouillon",
+      "billed_at": "",
+      "client_type": "externe",
+      "department": "CLIENT EXTERNE",
+      "date_start": "2027-03-18",
+      "date_end": "2027-03-19",
+      "attendees_count": 143,
+      "description": "Données de test générées",
+      "responsable": "Marc Morin",
+      "responsable_first_name": "Marc",
+      "responsable_last_name": "Morin",
+      "activity_manager": {
+        "first_name": "Marc",
+        "last_name": "Morin",
+        "type": "externe",
+        "email": "marc.morin@example.com",
+        "phone": "418-555-4525"
+      },
+      "reservations": [
+        {
+          "id": "fake-res-36-0",
+          "room_name": "HALL SFB",
+          "tariff_amount": 0,
+          "client_type": "externe",
+          "slots": [
+            {
+              "date": "2027-03-18",
+              "start_time": "16:00",
+              "end_time": "19:00"
+            },
+            {
+              "date": "2027-03-19",
+              "start_time": "16:00",
+              "end_time": "19:00"
+            }
+          ],
+          "staff": [],
+          "services": [],
+          "other_fees": []
+        },
+        {
+          "id": "fake-res-36-1",
+          "room_name": "HALL SFB",
+          "tariff_amount": 0,
+          "client_type": "externe",
+          "slots": [
+            {
+              "date": "2027-03-18",
+              "start_time": "17:00",
+              "end_time": "19:00"
+            },
+            {
+              "date": "2027-03-19",
+              "start_time": "17:00",
+              "end_time": "19:00"
+            }
+          ],
+          "staff": [],
+          "services": [],
+          "other_fees": []
+        }
+      ],
+      "distributions": [
+        {
+          "id": "fake-dist-36",
+          "account_code": "892-9020-04-851",
+          "amount": 415
+        }
+      ]
+    },
+    {
+      "id": "fake-1794839375026-37",
+      "name": "Conférence annuel 2027",
+      "mode": "soumission",
+      "state": "facturee",
+      "billed_at": "2027-05-11",
+      "client_type": "interne",
+      "department": "BICQ",
+      "date_start": "2027-05-10",
+      "date_end": "2027-05-11",
+      "attendees_count": 357,
+      "description": "Données de test générées",
+      "responsable": "François Tremblay",
+      "responsable_first_name": "François",
+      "responsable_last_name": "Tremblay",
+      "activity_manager": {
+        "first_name": "François",
+        "last_name": "Tremblay",
+        "type": "employe",
+        "email": "francois.tremblay@example.com",
+        "phone": "418-555-2565"
+      },
+      "reservations": [
+        {
+          "id": "fake-res-37-0",
+          "room_name": "SFB-POLY",
+          "tariff_amount": 375,
+          "client_type": "interne",
+          "slots": [
+            {
+              "date": "2027-05-10",
+              "start_time": "18:00",
+              "end_time": "23:00"
+            },
+            {
+              "date": "2027-05-11",
+              "start_time": "18:00",
+              "end_time": "23:00"
+            }
+          ],
+          "staff": [],
+          "services": [],
+          "other_fees": []
+        }
+      ],
+      "distributions": [
+        {
+          "id": "fake-dist-37",
+          "account_code": "892-9020-04-849",
+          "amount": 1531
+        }
+      ]
+    },
+    {
+      "id": "fake-1794839375026-38",
+      "name": "Gala de la rentrée 2026",
+      "mode": "soumission",
+      "state": "brouillon",
+      "billed_at": "",
+      "client_type": "externe",
+      "department": "CLIENT EXTERNE",
+      "date_start": "2026-10-17",
+      "date_end": "2026-10-17",
+      "attendees_count": 263,
+      "description": "Données de test générées",
+      "responsable": "Marc Pelletier",
+      "responsable_first_name": "Marc",
+      "responsable_last_name": "Pelletier",
+      "activity_manager": {
+        "first_name": "Marc",
+        "last_name": "Pelletier",
+        "type": "externe",
+        "email": "marc.pelletier@example.com",
+        "phone": "418-555-4910"
+      },
+      "reservations": [
+        {
+          "id": "fake-res-38-0",
+          "room_name": "SFB-POLY",
+          "tariff_amount": 0,
+          "client_type": "externe",
+          "slots": [
+            {
+              "date": "2026-10-17",
+              "start_time": "18:00",
+              "end_time": "20:00"
+            }
+          ],
+          "staff": [],
+          "services": [],
+          "other_fees": []
+        },
+        {
+          "id": "fake-res-38-1",
+          "room_name": "SFB-POLY",
+          "tariff_amount": 0,
+          "client_type": "externe",
+          "slots": [
+            {
+              "date": "2026-10-17",
+              "start_time": "15:00",
+              "end_time": "19:00"
+            }
+          ],
+          "staff": [],
+          "services": [],
+          "other_fees": []
+        }
+      ],
+      "distributions": [
+        {
+          "id": "fake-dist-38",
+          "account_code": "892-9020-01-853",
+          "amount": 1393
+        }
+      ]
+    },
+    {
+      "id": "fake-1794839375026-39",
+      "name": "Lancement des partenaires 2027",
+      "mode": "soumission",
+      "state": "soumise",
+      "billed_at": "",
+      "client_type": "externe",
+      "department": "CLIENT EXTERNE",
+      "date_start": "2027-04-04",
+      "date_end": "2027-04-06",
+      "attendees_count": 143,
+      "description": "Données de test générées",
+      "responsable": "Marie Gagnon",
+      "responsable_first_name": "Marie",
+      "responsable_last_name": "Gagnon",
+      "activity_manager": {
+        "first_name": "Marie",
+        "last_name": "Gagnon",
+        "type": "externe",
+        "email": "marie.gagnon@example.com",
+        "phone": "418-555-9588"
+      },
+      "reservations": [
+        {
+          "id": "fake-res-39-0",
+          "room_name": "HALL SFB",
+          "tariff_amount": 0,
+          "client_type": "externe",
+          "slots": [
+            {
+              "date": "2027-04-04",
+              "start_time": "17:00",
+              "end_time": "19:00"
+            },
+            {
+              "date": "2027-04-05",
+              "start_time": "17:00",
+              "end_time": "21:00"
+            },
+            {
+              "date": "2027-04-06",
+              "start_time": "17:00",
+              "end_time": "20:00"
+            }
+          ],
+          "staff": [],
+          "services": [],
+          "other_fees": []
+        },
+        {
+          "id": "fake-res-39-1",
+          "room_name": "HALL SFB",
+          "tariff_amount": 0,
+          "client_type": "externe",
+          "slots": [
+            {
+              "date": "2027-04-04",
+              "start_time": "15:00",
+              "end_time": "17:00"
+            },
+            {
+              "date": "2027-04-05",
+              "start_time": "15:00",
+              "end_time": "17:00"
+            },
+            {
+              "date": "2027-04-06",
+              "start_time": "15:00",
+              "end_time": "19:00"
+            }
+          ],
+          "staff": [],
+          "services": [],
+          "other_fees": []
+        }
+      ],
+      "distributions": [
+        {
+          "id": "fake-dist-39",
+          "account_code": "892-9020-00-889",
+          "amount": 541
+        }
+      ]
+    }
+  ]
+}
