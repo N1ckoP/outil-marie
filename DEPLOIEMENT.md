@@ -1,5 +1,7 @@
 # Déploiement en ligne (multi-utilisateurs)
 
+Version en ligne actuelle : <https://projet-kim.web.app> (projet Firebase `projet-kim`).
+
 L'application peut fonctionner de deux façons, choisies **au moment du build** :
 
 | Mode | Quand | Données |
@@ -54,6 +56,7 @@ et Supabase le refusent côté serveur, pas seulement dans l'interface).
    temporaire ; la personne peut ensuite utiliser « Mot de passe oublié »). Copier son **UID**.
 2. Firestore → collection `users` → document dont l'ID est l'**UID** → champ
    `role` (texte) = `full_access` (tout) ou `dashboard_only` (lecture du tableau de bord seulement).
+   Un compte `dashboard_only` ne voit que la section Tableau de bord, sans pouvoir modifier.
 3. Supabase → SQL Editor :
    ```sql
    insert into public.allowed_users (email, can_write) values ('prenom.nom@cegepjonquiere.ca', true);

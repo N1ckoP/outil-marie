@@ -162,7 +162,21 @@ src/
   state/             Couche de données (voir §1)
   types/             Types partagés (Activity, ...)
   utils/             Fonctions utilitaires génériques
+styles/              SCSS par zone (_mobile.scss : affichage cellulaire, chargé en dernier)
+supabase/storage.sql Politiques Supabase Storage (pièces jointes en ligne)
+firestore.rules      Règles de sécurité Firestore (rôles, voir DEPLOIEMENT.md)
+.github/workflows/   Test, build et déploiement Firebase à chaque push sur main
 ```
+
+### Où vivent les fonctionnalités ajoutées
+
+| Besoin | Fichiers |
+| --- | --- |
+| Multi-utilisateurs | `state/cloud.ts` (Firestore + Auth), `state/cloud-files.ts` (Supabase), `state/permissions.ts` (rôles), `components/layout/LoginScreen.tsx`, `firestore.rules` |
+| Mobile | `styles/_mobile.scss` (tout l'affichage ≤ 768 px) |
+| Calendrier par salle | `components/calendar-view.tsx` (`getParsedActivities(roomFilter)`) |
+| Tableau de bord | `dashboard.ts` (filtres, heures facturées/non facturées, jour/soir, `EVENING_START_TIME`, regroupements par mois/département/catégorie), `components/dashboard-view.tsx` (barre de filtres, graphiques horizontaux) |
+| Exportation | `services/excel-export.ts` (colonnes catégorie de client, onglets SOMMAIRE et PAR MOIS), `services/excel-export-options.ts`, `components/modals/excel-export/` |
 
 ## 4. Convention de nommage des fichiers dans `src/components/`
 
